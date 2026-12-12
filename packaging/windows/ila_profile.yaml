@@ -1,0 +1,29 @@
+# Startup example only. Confirm every board-specific value before saving.
+# This is not a measured clock; configure the actual ILA clock rate for your board.
+schema_version: 2
+setup_required: true
+name: My ILA (configure before capture)
+bitstream: ""
+ltx: D:/path/to/matching_design.ltx
+device: ""
+ila_name: hw_ila_1
+probes:
+  i:
+    column: data_i[15:0]
+    bits: 16
+  q:
+    column: data_q[15:0]
+    bits: 16
+points: 65536
+ila_sample_rate_hz: 1000000.0
+decimation: 20
+# 0 leaves the cable alone; e.g. 15000000 raises TCK to 15 MHz (faster upload).
+jtag_freq_hz: 0
+trigger:
+  mode: immediate
+  probe: ""
+  value: eq1'bR
+display:
+  y_scale: auto
+  y_min_dbfs: -180
+  y_max_dbfs: 10

@@ -1,0 +1,25 @@
+schema_version: 2
+name: Example-IQ-ILA
+bitstream: ""
+ltx: D:/path/to/your_design.ltx
+device: ""
+ila_name: hw_ila_1
+probes:
+  i:
+    column: iq_data_i[15:0]
+    bits: 16
+  q:
+    column: iq_data_q[15:0]
+    bits: 16
+points: 16384
+ila_sample_rate_hz: 61440000.0
+decimation: 1
+jtag_freq_hz: 0
+trigger:
+  mode: immediate
+  probe: ""
+  value: eq1'bR
+display:
+  y_scale: auto
+  y_min_dbfs: -180
+  y_max_dbfs: 10
