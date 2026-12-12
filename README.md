@@ -84,6 +84,7 @@ python -m unittest discover -s tests
 
 ## Documentation
 
+- Step-by-step illustrated User Guide (Chinese, recommended for first-time users): [docs/user-guide.md](docs/user-guide.md) | Word version: [docs/ila_scope_user_guide_V0.6.docx](docs/ila_scope_user_guide_V0.6.docx)
 - Detailed technical manual (Chinese): [docs/ila-scope-manual.md](docs/ila-scope-manual.md)
 - Windows packaging notes: [packaging/windows/README.md](packaging/windows/README.md)
 
